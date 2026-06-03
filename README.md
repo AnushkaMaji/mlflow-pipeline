@@ -27,6 +27,14 @@ Fraud Dataset → Train 3 Models → MLflow Experiment Tracking → Model Regist
 
 **Promoted to Production:** XGBoost v3 (F1: 1.0000)
 
+## Screenshots
+
+**Experiments — all 3 runs tracked:**
+![MLflow Experiments](screenshots/Screenshot%202026-06-03%20103050.png)
+
+**Model Registry — fraud-detector v3 in Production:**
+![MLflow Model Registry](screenshots/Screenshot%202026-06-03%20103140.png)
+
 ## Quick Start
 
 ```bash
