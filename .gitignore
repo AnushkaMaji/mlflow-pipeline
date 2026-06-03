@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+data/fraud_dataset.csv
+mlruns/
+*.egg-info/
